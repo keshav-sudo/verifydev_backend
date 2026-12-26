@@ -597,4 +597,4 @@ curl http://localhost:8003/health  # Resume
 
 ---
 
-> Built with ❤️ for developers who want their skills verified
+> Built with ❤️ for developers who want their skills verified.   
